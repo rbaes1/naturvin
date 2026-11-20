@@ -19,23 +19,21 @@
     "storeStock": 0
   },
   {
-    "id": "24412300",
-    "num": "95057",
-    "name": "Beaujolais Nouveau",
-    "sub": "Domaine Jean Foillard",
-    "producer": "Jean Foillard",
-    "country": "Frankrike",
+    "id": "61402083",
+    "num": "93239",
+    "name": "Fred",
+    "sub": "Strekov 1075",
+    "producer": "Strekov 1075",
+    "country": "Slovakien",
     "cat": "Rött vin",
-    "price": 179.0,
-    "vintage": "2026",
-    "grapes": [
-      "Gamay"
-    ],
+    "price": 260.0,
+    "vintage": null,
+    "grapes": [],
     "organic": false,
     "conf": 1.0,
-    "method": "fuzzy",
+    "method": "claude",
     "assortment": "Tillfälligt sortiment",
-    "launched": "2026-11-19T00:00:00",
+    "launched": "2026-03-20T00:00:00",
     "inStore": false,
     "storeStock": 0
   },
@@ -77,7 +75,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-25T00:00:00",
     "inStore": true,
-    "storeStock": 21
+    "storeStock": 15
   },
   {
     "id": "64795713",
@@ -101,27 +99,6 @@
     "storeStock": 6
   },
   {
-    "id": "59657490",
-    "num": "92675",
-    "name": "La Bruja",
-    "sub": "Vino Regional",
-    "producer": "Comando G",
-    "country": "Spanien",
-    "cat": "Rött vin",
-    "price": 301.0,
-    "vintage": "2024",
-    "grapes": [
-      "Garnacha"
-    ],
-    "organic": false,
-    "conf": 1.0,
-    "method": "fuzzy",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2026-09-11T00:00:00",
-    "inStore": false,
-    "storeStock": 0
-  },
-  {
     "id": "64087492",
     "num": "90442",
     "name": "Lamoresca",
@@ -142,7 +119,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-07T00:00:00",
     "inStore": true,
-    "storeStock": 19
+    "storeStock": 17
   },
   {
     "id": "64795842",
@@ -163,7 +140,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 15
+    "storeStock": 2
   },
   {
     "id": "52979738",
@@ -203,7 +180,7 @@
     "assortment": "Fast sortiment",
     "launched": "2019-09-16T00:00:00",
     "inStore": true,
-    "storeStock": 14
+    "storeStock": 13
   },
   {
     "id": "24401831",
@@ -224,7 +201,7 @@
     "assortment": "Fast sortiment",
     "launched": "2019-09-23T00:00:00",
     "inStore": true,
-    "storeStock": 13
+    "storeStock": 11
   },
   {
     "id": "66066855",
@@ -237,7 +214,7 @@
     "price": 189.0,
     "vintage": "2025",
     "grapes": [
-      "Syrah"
+      "Cabernet franc"
     ],
     "organic": true,
     "conf": 1.0,
@@ -245,7 +222,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-06T00:00:00",
     "inStore": true,
-    "storeStock": 12
+    "storeStock": 1
   },
   {
     "id": "64084533",
@@ -287,7 +264,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-13T00:00:00",
     "inStore": true,
-    "storeStock": 68
+    "storeStock": 59
   },
   {
     "id": "59718789",
@@ -307,8 +284,8 @@
     "method": "fuzzy",
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-11T00:00:00",
-    "inStore": true,
-    "storeStock": 7
+    "inStore": false,
+    "storeStock": 0
   },
   {
     "id": "64606036",
@@ -327,7 +304,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-07-10T00:00:00",
     "inStore": true,
-    "storeStock": 25
+    "storeStock": 16
   },
   {
     "id": "65160673",
@@ -372,7 +349,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-06T00:00:00",
     "inStore": true,
-    "storeStock": 31
+    "storeStock": 1
   },
   {
     "id": "64055672",
@@ -433,7 +410,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-25T00:00:00",
     "inStore": true,
-    "storeStock": 24
+    "storeStock": 20
   },
   {
     "id": "60796708",
@@ -451,6 +428,27 @@
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-04-17T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
+    "id": "60614416",
+    "num": "95120",
+    "name": "Calabretta",
+    "sub": "Vigne Vecchie Nerello Mascalese",
+    "producer": "Pro.Ma.T di Massimiliano Calabretta",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 281.0,
+    "vintage": "2016",
+    "grapes": [
+      "Nerello mascalese"
+    ],
+    "organic": false,
+    "conf": 0.95,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-09-18T00:00:00",
     "inStore": false,
     "storeStock": 0
   },
@@ -474,7 +472,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-25T00:00:00",
     "inStore": true,
-    "storeStock": 54
+    "storeStock": 50
   },
   {
     "id": "60796158",
@@ -516,7 +514,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-30T00:00:00",
     "inStore": true,
-    "storeStock": 26
+    "storeStock": 25
   },
   {
     "id": "64606147",
@@ -537,7 +535,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-09T00:00:00",
     "inStore": true,
-    "storeStock": 12
+    "storeStock": 11
   },
   {
     "id": "64885664",
@@ -558,26 +556,28 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-13T00:00:00",
     "inStore": true,
-    "storeStock": 35
+    "storeStock": 25
   },
   {
-    "id": "64887170",
-    "num": "94907",
-    "name": "Envinate",
-    "sub": "Albahra",
-    "producer": "Viticultor Envinate, S.L.",
+    "id": "60181688",
+    "num": "94310",
+    "name": "El Mentridano Blanco",
+    "sub": "Vitícola Mentridana",
+    "producer": "Vitícola Mentridana",
     "country": "Spanien",
-    "cat": "Rött vin",
-    "price": 190.0,
+    "cat": "Vitt vin",
+    "price": 251.0,
     "vintage": "2024",
-    "grapes": [],
+    "grapes": [
+      "Garnacha blanca"
+    ],
     "organic": false,
     "conf": 0.95,
-    "method": "claude",
+    "method": "fuzzy",
     "assortment": "Tillfälligt sortiment",
-    "launched": "2026-11-27T00:00:00",
-    "inStore": false,
-    "storeStock": 0
+    "launched": "2026-08-07T00:00:00",
+    "inStore": true,
+    "storeStock": 1
   },
   {
     "id": "59732442",
@@ -638,7 +638,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-04T00:00:00",
     "inStore": true,
-    "storeStock": 18
+    "storeStock": 15
   },
   {
     "id": "62855946",
@@ -659,7 +659,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-28T00:00:00",
     "inStore": true,
-    "storeStock": 11
+    "storeStock": 6
   },
   {
     "id": "65772694",
@@ -677,25 +677,6 @@
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-06T00:00:00",
-    "inStore": true,
-    "storeStock": 13
-  },
-  {
-    "id": "64796083",
-    "num": "94552",
-    "name": "Rosso di Montalcino",
-    "sub": "Podere Sante Marie",
-    "producer": "Podere Sante Marie",
-    "country": "Italien",
-    "cat": "Rött vin",
-    "price": 429.0,
-    "vintage": "2024",
-    "grapes": [],
-    "organic": false,
-    "conf": 0.95,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2026-09-17T00:00:00",
     "inStore": false,
     "storeStock": 0
   },
@@ -721,26 +702,7 @@
     "assortment": "Fast sortiment",
     "launched": "2010-10-01T00:00:00",
     "inStore": true,
-    "storeStock": 1
-  },
-  {
-    "id": "32103668",
-    "num": "90424",
-    "name": "Zidarich",
-    "sub": "Teran",
-    "producer": "Azienda Agricola Zidarich",
-    "country": "Italien",
-    "cat": "Rött vin",
-    "price": 349.0,
-    "vintage": "2020",
-    "grapes": [],
-    "organic": false,
-    "conf": 0.95,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2023-07-07T00:00:00",
-    "inStore": false,
-    "storeStock": 0
+    "storeStock": 7
   },
   {
     "id": "58094981",
@@ -764,6 +726,25 @@
     "storeStock": 0
   },
   {
+    "id": "60857926",
+    "num": "93882",
+    "name": "Adalia",
+    "sub": "Valpolicella Ripasso Superiore Balt",
+    "producer": "Azienda Agricola Camerani Marinella",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 159.0,
+    "vintage": "2024",
+    "grapes": [],
+    "organic": true,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-07-31T00:00:00",
+    "inStore": true,
+    "storeStock": 11
+  },
+  {
     "id": "62230228",
     "num": "94384",
     "name": "Akaet valle del malpaso",
@@ -782,7 +763,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-21T00:00:00",
     "inStore": true,
-    "storeStock": 31
+    "storeStock": 30
   },
   {
     "id": "24544725",
@@ -803,7 +784,7 @@
     "assortment": "Fast sortiment",
     "launched": "2020-11-30T00:00:00",
     "inStore": true,
-    "storeStock": 19
+    "storeStock": 20
   },
   {
     "id": "62868452",
@@ -824,7 +805,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-30T00:00:00",
     "inStore": true,
-    "storeStock": 21
+    "storeStock": 18
   },
   {
     "id": "39778112",
@@ -905,6 +886,86 @@
     "storeStock": 2
   },
   {
+    "id": "64267260",
+    "num": "90636",
+    "name": "Barolo Pira",
+    "sub": "Barolo Pira",
+    "producer": "Roagna Azienda Agricola I Paglieri S.S",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 1999.0,
+    "vintage": "2020",
+    "grapes": [],
+    "organic": false,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-05-28T00:00:00",
+    "inStore": true,
+    "storeStock": 4
+  },
+  {
+    "id": "44762261",
+    "num": "91240",
+    "name": "Barolo Pira",
+    "sub": "Roagna Azienda Agricola I Paglieri",
+    "producer": "Roagna Azienda Agricola I Paglieri S.S",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 1999.0,
+    "vintage": "2018",
+    "grapes": [
+      "Nebbiolo"
+    ],
+    "organic": false,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2024-08-15T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
+    "id": "44762208",
+    "num": "90305",
+    "name": "Barolo Pira Vecchie Viti",
+    "sub": "Roagna Azienda Agricola I Paglieri",
+    "producer": "Roagna Azienda Agricola I Paglieri S.S",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 4999.0,
+    "vintage": "2018",
+    "grapes": [],
+    "organic": false,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2024-08-15T00:00:00",
+    "inStore": true,
+    "storeStock": 1
+  },
+  {
+    "id": "44762241",
+    "num": "90692",
+    "name": "Barolo Rocche di Castiglione",
+    "sub": "Roagna Azienda Agricola I Paglieri",
+    "producer": "Roagna Azienda Agricola I Paglieri S.S",
+    "country": "Italien",
+    "cat": "Rött vin",
+    "price": 1999.0,
+    "vintage": "2018",
+    "grapes": [
+      "Nebbiolo"
+    ],
+    "organic": false,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2024-08-15T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
     "id": "65330547",
     "num": "92545",
     "name": "Bastingage",
@@ -948,6 +1009,27 @@
     "storeStock": 0
   },
   {
+    "id": "69126967",
+    "num": "92454",
+    "name": "Bourgeuil Clos la Henry Monopole",
+    "sub": "Nicolas Grosbois",
+    "producer": "SARL Nicolas Grosbois",
+    "country": "Frankrike",
+    "cat": "Rött vin",
+    "price": 219.0,
+    "vintage": "2025",
+    "grapes": [
+      "Cabernet franc"
+    ],
+    "organic": true,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-12-11T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
     "id": "64885568",
     "num": "94687",
     "name": "Bunter Sandstein Chardonnay",
@@ -966,7 +1048,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-13T00:00:00",
     "inStore": true,
-    "storeStock": 13
+    "storeStock": 24
   },
   {
     "id": "24447501",
@@ -987,7 +1069,7 @@
     "assortment": "Fast sortiment",
     "launched": "2020-03-02T00:00:00",
     "inStore": true,
-    "storeStock": 14
+    "storeStock": 19
   },
   {
     "id": "64795875",
@@ -1008,8 +1090,8 @@
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-02T00:00:00",
-    "inStore": true,
-    "storeStock": 3
+    "inStore": false,
+    "storeStock": 0
   },
   {
     "id": "54946313",
@@ -1074,27 +1156,6 @@
     "storeStock": 0
   },
   {
-    "id": "35310756",
-    "num": "90594",
-    "name": "EGO Vinum Espumoso Ancestral",
-    "sub": "Rosado",
-    "producer": "DIONISIS AGRICULTURA BIOLOGICA / LA BODEGA DE LAS ESTRLLAS",
-    "country": "Spanien",
-    "cat": "Rosévin",
-    "price": 179.0,
-    "vintage": "2022",
-    "grapes": [
-      "Tempranillo"
-    ],
-    "organic": true,
-    "conf": 0.9,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2023-07-21T00:00:00",
-    "inStore": false,
-    "storeStock": 0
-  },
-  {
     "id": "64795902",
     "num": "94488",
     "name": "Friedelsheimer Rosengarten Chardonnay",
@@ -1111,7 +1172,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-30T00:00:00",
     "inStore": true,
-    "storeStock": 17
+    "storeStock": 15
   },
   {
     "id": "36696795",
@@ -1132,7 +1193,7 @@
     "assortment": "Fast sortiment",
     "launched": "2023-07-25T00:00:00",
     "inStore": true,
-    "storeStock": 27
+    "storeStock": 30
   },
   {
     "id": "47345459",
@@ -1153,7 +1214,7 @@
     "assortment": "Fast sortiment",
     "launched": "2024-12-02T00:00:00",
     "inStore": true,
-    "storeStock": 20
+    "storeStock": 16
   },
   {
     "id": "65160617",
@@ -1217,7 +1278,7 @@
     "assortment": "Fast sortiment",
     "launched": "2016-06-01T00:00:00",
     "inStore": true,
-    "storeStock": 10
+    "storeStock": 14
   },
   {
     "id": "56923191",
@@ -1262,27 +1323,6 @@
     "storeStock": 0
   },
   {
-    "id": "58089537",
-    "num": "92044",
-    "name": "Les Graves Chinon",
-    "sub": "Domaine Fabrice Gasnier",
-    "producer": "Domaine Fabrice Gasnier",
-    "country": "Frankrike",
-    "cat": "Rött vin",
-    "price": 169.0,
-    "vintage": "2023",
-    "grapes": [
-      "Cabernet franc"
-    ],
-    "organic": true,
-    "conf": 0.9,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2026-02-13T00:00:00",
-    "inStore": false,
-    "storeStock": 0
-  },
-  {
     "id": "24655716",
     "num": "7959",
     "name": "Loxarel",
@@ -1302,7 +1342,7 @@
     "assortment": "Fast sortiment",
     "launched": "2022-03-01T00:00:00",
     "inStore": true,
-    "storeStock": 20
+    "storeStock": 19
   },
   {
     "id": "13430272",
@@ -1325,7 +1365,7 @@
     "assortment": "Fast sortiment",
     "launched": "2018-09-01T00:00:00",
     "inStore": true,
-    "storeStock": 56
+    "storeStock": 34
   },
   {
     "id": "69139379",
@@ -1346,7 +1386,29 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-13T00:00:00",
     "inStore": true,
-    "storeStock": 34
+    "storeStock": 26
+  },
+  {
+    "id": "25016070",
+    "num": "94844",
+    "name": "Mas del Serral",
+    "sub": "Pepe Raventós",
+    "producer": "Mas de Serral de Pepe Raventós",
+    "country": "Spanien",
+    "cat": "Mousserande vin",
+    "price": 1201.0,
+    "vintage": "2010",
+    "grapes": [
+      "Xarel-lo",
+      "Bastardo negro"
+    ],
+    "organic": false,
+    "conf": 0.9,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2022-12-09T00:00:00",
+    "inStore": false,
+    "storeStock": 0
   },
   {
     "id": "58088802",
@@ -1386,7 +1448,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-06T00:00:00",
     "inStore": true,
-    "storeStock": 45
+    "storeStock": 36
   },
   {
     "id": "53663251",
@@ -1428,7 +1490,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-06T00:00:00",
     "inStore": true,
-    "storeStock": 27
+    "storeStock": 16
   },
   {
     "id": "24694379",
@@ -1447,7 +1509,7 @@
     "assortment": "Fast sortiment",
     "launched": "2022-04-19T00:00:00",
     "inStore": true,
-    "storeStock": 28
+    "storeStock": 27
   },
   {
     "id": "62239802",
@@ -1468,7 +1530,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-25T00:00:00",
     "inStore": true,
-    "storeStock": 21
+    "storeStock": 20
   },
   {
     "id": "64988899",
@@ -1492,7 +1554,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-28T00:00:00",
     "inStore": true,
-    "storeStock": 6
+    "storeStock": 4
   },
   {
     "id": "64195356",
@@ -1513,7 +1575,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-07-31T00:00:00",
     "inStore": true,
-    "storeStock": 20
+    "storeStock": 19
   },
   {
     "id": "53665830",
@@ -1553,7 +1615,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-30T00:00:00",
     "inStore": true,
-    "storeStock": 34
+    "storeStock": 24
   },
   {
     "id": "65160625",
@@ -1571,27 +1633,8 @@
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-20T00:00:00",
-    "inStore": false,
-    "storeStock": 0
-  },
-  {
-    "id": "65126604",
-    "num": "93048",
-    "name": "Trebbiano d'Abruzzo",
-    "sub": "Valentini",
-    "producer": "Azienda Agricola Valentini",
-    "country": "Italien",
-    "cat": "Vitt vin",
-    "price": 1595.0,
-    "vintage": "2021",
-    "grapes": [],
-    "organic": false,
-    "conf": 0.9,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2026-08-13T00:00:00",
-    "inStore": false,
-    "storeStock": 0
+    "inStore": true,
+    "storeStock": 87
   },
   {
     "id": "64795862",
@@ -1654,7 +1697,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 6
+    "storeStock": 7
   },
   {
     "id": "59732254",
@@ -1713,7 +1756,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-11T00:00:00",
     "inStore": true,
-    "storeStock": 48
+    "storeStock": 43
   },
   {
     "id": "66767153",
@@ -1773,7 +1816,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 19
+    "storeStock": 12
   },
   {
     "id": "65159078",
@@ -1792,26 +1835,49 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 38
+    "storeStock": 25
   },
   {
-    "id": "63432537",
-    "num": "92255",
-    "name": "Cottà",
-    "sub": "Sottimano",
-    "producer": "Sottimano",
-    "country": "Italien",
+    "id": "68044211",
+    "num": "96488",
+    "name": "Cotes du Rhone",
+    "sub": "Domain D´Ourea",
+    "producer": "Adrien Roustan",
+    "country": "Frankrike",
     "cat": "Rött vin",
-    "price": 699.0,
-    "vintage": "2023",
+    "price": 199.0,
+    "vintage": "2024",
     "grapes": [],
-    "organic": false,
+    "organic": true,
     "conf": 0.85,
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
-    "launched": "2026-05-28T00:00:00",
-    "inStore": true,
-    "storeStock": 1
+    "launched": "2026-12-11T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
+    "id": "68466156",
+    "num": "93333",
+    "name": "De Sousa",
+    "sub": "Brut Tradition",
+    "producer": "De Sousa & Fils",
+    "country": "Frankrike",
+    "cat": "Mousserande vin",
+    "price": 499.0,
+    "vintage": null,
+    "grapes": [
+      "Chardonnay",
+      "Pinot noir",
+      "Pinot meunier"
+    ],
+    "organic": true,
+    "conf": 0.85,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-12-11T00:00:00",
+    "inStore": false,
+    "storeStock": 0
   },
   {
     "id": "34581844",
@@ -1832,7 +1898,7 @@
     "assortment": "Fast sortiment",
     "launched": "2023-04-25T00:00:00",
     "inStore": true,
-    "storeStock": 26
+    "storeStock": 22
   },
   {
     "id": "65870478",
@@ -1872,7 +1938,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-14T00:00:00",
     "inStore": true,
-    "storeStock": 18
+    "storeStock": 17
   },
   {
     "id": "63196301",
@@ -1894,7 +1960,7 @@
     "assortment": "Fast sortiment",
     "launched": "2026-06-01T00:00:00",
     "inStore": true,
-    "storeStock": 24
+    "storeStock": 19
   },
   {
     "id": "807497",
@@ -1915,6 +1981,25 @@
     "method": "claude",
     "assortment": "Fast sortiment",
     "launched": "2014-03-01T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
+    "id": "61065854",
+    "num": "91330",
+    "name": "Marcio Lopes",
+    "sub": "Pequenos Rebentos Atlantico",
+    "producer": "Marcio Lopes",
+    "country": "Portugal",
+    "cat": "Rött vin",
+    "price": 220.0,
+    "vintage": "2024",
+    "grapes": [],
+    "organic": false,
+    "conf": 0.85,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-02-20T00:00:00",
     "inStore": false,
     "storeStock": 0
   },
@@ -1963,7 +2048,7 @@
     "assortment": "Fast sortiment",
     "launched": "2010-10-01T00:00:00",
     "inStore": true,
-    "storeStock": 12
+    "storeStock": 4
   },
   {
     "id": "65345061",
@@ -1982,7 +2067,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 39
+    "storeStock": 36
   },
   {
     "id": "60857944",
@@ -2027,7 +2112,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-09T00:00:00",
     "inStore": true,
-    "storeStock": 32
+    "storeStock": 31
   },
   {
     "id": "65345036",
@@ -2048,7 +2133,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-16T00:00:00",
     "inStore": true,
-    "storeStock": 24
+    "storeStock": 21
   },
   {
     "id": "64084478",
@@ -2067,7 +2152,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-08-14T00:00:00",
     "inStore": true,
-    "storeStock": 9
+    "storeStock": 5
   },
   {
     "id": "62869263",
@@ -2088,28 +2173,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-11-13T00:00:00",
     "inStore": true,
-    "storeStock": 45
-  },
-  {
-    "id": "65773384",
-    "num": "92816",
-    "name": "Pouilly-Fumé MCMLV",
-    "sub": "Domaine du Bouchot",
-    "producer": "Domaine du Bouchot",
-    "country": "Frankrike",
-    "cat": "Vitt vin",
-    "price": 309.0,
-    "vintage": "2023",
-    "grapes": [
-      "Sauvignon blanc"
-    ],
-    "organic": true,
-    "conf": 0.85,
-    "method": "claude",
-    "assortment": "Tillfälligt sortiment",
-    "launched": "2026-11-20T00:00:00",
-    "inStore": false,
-    "storeStock": 0
+    "storeStock": 28
   },
   {
     "id": "66873024",
@@ -2253,7 +2317,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-04T00:00:00",
     "inStore": true,
-    "storeStock": 7
+    "storeStock": 15
   },
   {
     "id": "53663711",
@@ -2315,7 +2379,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-10-09T00:00:00",
     "inStore": true,
-    "storeStock": 25
+    "storeStock": 24
   },
   {
     "id": "24612021",
@@ -2338,7 +2402,7 @@
     "assortment": "Fast sortiment",
     "launched": "2021-06-14T00:00:00",
     "inStore": true,
-    "storeStock": 19
+    "storeStock": 20
   },
   {
     "id": "24698267",
@@ -2360,26 +2424,48 @@
     "assortment": "Fast sortiment",
     "launched": "2022-03-28T00:00:00",
     "inStore": true,
-    "storeStock": 21
+    "storeStock": 14
   },
   {
-    "id": "69126872",
-    "num": "90389",
-    "name": "Liebedich",
-    "sub": "Grüner Veltliner",
-    "producer": "Weingut Veyder-Malberg",
-    "country": "Österrike",
-    "cat": "Vitt vin",
-    "price": 319.0,
-    "vintage": "2025",
+    "id": "66866426",
+    "num": "94713",
+    "name": "Kobal Roots",
+    "sub": "Blaufrankisch",
+    "producer": "Kobal Wine Estate D.O.O.",
+    "country": "Slovenien",
+    "cat": "Rött vin",
+    "price": 179.0,
+    "vintage": "2024",
     "grapes": [
-      "Grüner veltliner"
+      "Blaufränkisch"
     ],
     "organic": false,
     "conf": 0.8,
     "method": "claude",
     "assortment": "Tillfälligt sortiment",
-    "launched": "2026-11-20T00:00:00",
+    "launched": "2026-11-13T00:00:00",
+    "inStore": true,
+    "storeStock": 18
+  },
+  {
+    "id": "24444756",
+    "num": "7583",
+    "name": "Leclerc Briant",
+    "sub": "Champagne Rosé",
+    "producer": "Leclerc Briant",
+    "country": "Frankrike",
+    "cat": "Mousserande vin",
+    "price": 589.0,
+    "vintage": null,
+    "grapes": [
+      "Chardonnay",
+      "Pinot noir"
+    ],
+    "organic": true,
+    "conf": 0.8,
+    "method": "claude",
+    "assortment": "Fast sortiment",
+    "launched": "2020-03-02T00:00:00",
     "inStore": false,
     "storeStock": 0
   },
@@ -2403,6 +2489,27 @@
     "storeStock": 0
   },
   {
+    "id": "59269777",
+    "num": "93242",
+    "name": "Magoutes Vineyard",
+    "sub": "Vielles Vignes Blanc",
+    "producer": "Magoutes Vineyard",
+    "country": "Grekland",
+    "cat": "Vitt vin",
+    "price": 229.0,
+    "vintage": "2024",
+    "grapes": [
+      "Xynomavro"
+    ],
+    "organic": false,
+    "conf": 0.8,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-03-20T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
     "id": "64606320",
     "num": "93641",
     "name": "Marjan Simcic Domaine",
@@ -2421,7 +2528,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-11T00:00:00",
     "inStore": true,
-    "storeStock": 48
+    "storeStock": 47
   },
   {
     "id": "64989015",
@@ -2508,6 +2615,27 @@
     "storeStock": 0
   },
   {
+    "id": "65010315",
+    "num": "95202",
+    "name": "Weingut Schlipf Schneider",
+    "sub": "Weil Am Rhein Spätburgunder",
+    "producer": "Weingut am Schlipf Schneider",
+    "country": "Tyskland",
+    "cat": "Rött vin",
+    "price": 259.0,
+    "vintage": "2023",
+    "grapes": [
+      "Spätburgunder"
+    ],
+    "organic": true,
+    "conf": 0.8,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-08-21T00:00:00",
+    "inStore": false,
+    "storeStock": 0
+  },
+  {
     "id": "396891",
     "num": "2295",
     "name": "Blason de Bourgogne Mâcon-Villages",
@@ -2526,7 +2654,7 @@
     "assortment": "Fast sortiment",
     "launched": "2009-10-01T00:00:00",
     "inStore": true,
-    "storeStock": 11
+    "storeStock": 18
   },
   {
     "id": "439776",
@@ -2547,7 +2675,7 @@
     "assortment": "Fast sortiment",
     "launched": "2010-10-01T00:00:00",
     "inStore": true,
-    "storeStock": 20
+    "storeStock": 13
   },
   {
     "id": "64795698",
@@ -2592,7 +2720,7 @@
     "assortment": "Tillfälligt sortiment",
     "launched": "2026-09-18T00:00:00",
     "inStore": true,
-    "storeStock": 8
+    "storeStock": 6
   },
   {
     "id": "60624610",
@@ -2617,5 +2745,28 @@
     "launched": "2026-10-09T00:00:00",
     "inStore": true,
     "storeStock": 20
+  },
+  {
+    "id": "62766689",
+    "num": "92910",
+    "name": "Pink Punk",
+    "sub": "Chichateau",
+    "producer": "Chichateau Doo",
+    "country": "Serbien",
+    "cat": "Rosévin",
+    "price": 159.0,
+    "vintage": "2025",
+    "grapes": [
+      "Cabernet franc",
+      "Merlot",
+      "Cabernet sauvignon"
+    ],
+    "organic": false,
+    "conf": 0.7,
+    "method": "claude",
+    "assortment": "Tillfälligt sortiment",
+    "launched": "2026-05-22T00:00:00",
+    "inStore": false,
+    "storeStock": 0
   }
 ]
